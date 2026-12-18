@@ -87,8 +87,4 @@ This repository is maintained for:
 
 For the improved implementation, refer to the separate optimized R-Buffer backend repository.
 
----
 
-**Developed by Mahdi Jalali**
-
-GitHub: https://github.com/Mahdi2026-EN
